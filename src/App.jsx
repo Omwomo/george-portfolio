@@ -691,7 +691,7 @@ export default function App() {
                 <div className="photo-box">
                   {/* REPLACE: Change false → true and set src="/images/profile.jpg" */}
                   {true ? (
-                    <img src="/public/images/about_image.jpg" alt="George Kekumu" />
+                    <img src="/images/about_image.jpg" alt="George Kekumu" />
                   ) : (
                     <div className="photo-ph">
                       <span>👤</span>
